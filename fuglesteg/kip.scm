@@ -17,7 +17,7 @@
   #:use-module (gnu packages gl)
   #:use-module (gnu packages xorg)
   #:use-module (gnu packages video)
-  #:use-module (gnu packages wm)
+  #:use-module (gnu packages window-management)
   #:use-module (gnu packages xdisorg)
   #:use-module (gnu services linux)
   #:use-module (gnu services xorg)
@@ -64,6 +64,7 @@
                   light
                   gnome-software
                   intel-media-driver/nonfree
+                  stumpwm
                   ;xf86-input-synaptics
                   xf86-input-wacom
                   %base-packages))
